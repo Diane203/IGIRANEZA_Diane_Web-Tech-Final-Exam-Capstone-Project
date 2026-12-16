@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Hope Haven API (MySQL)",
+      "request": "launch",
+      "mainClass": "com.hopehaven.HopeHavenApplication",
+      "cwd": "${workspaceFolder}\\backend",
+      "env": {
+        "DB_PASSWORD": "${input:dbPassword}"
+      }
+    },
+    {
+      "type": "java",
+      "name": "Hope Haven API (Presentation)",
+      "request": "launch",
+      "mainClass": "com.hopehaven.HopeHavenApplication",
+      "cwd": "${workspaceFolder}\\backend",
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "presentation"
+      }
+    },
+    {
+      "type": "pwa-node",
+      "name": "Hope Haven Frontend",
+      "request": "launch",
+      "program": "${workspaceFolder}\\frontend\\node_modules\\vite\\bin\\vite.js",
+      "args": ["--host", "127.0.0.1"],
+      "cwd": "${workspaceFolder}\\frontend",
+      "console": "integratedTerminal",
+      "serverReadyAction": {
+        "pattern": "Local:\\s+(http://(?:localhost|127\\.0\\.0\\.1):\\d+/)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Hope Haven (MySQL)",
+      "configurations": [
+        "Hope Haven API (MySQL)",
+        "Hope Haven Frontend"
+      ],
+      "stopAll": true
+    },
+    {
+      "name": "Hope Haven (Local Presentation)",
+      "configurations": [
+        "Hope Haven API (Presentation)",
+        "Hope Haven Frontend"
+      ],
+      "stopAll": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "dbPassword",
+      "type": "promptString",
+      "description": "MySQL password for the root user (press Enter if there is none)",
+      "password": true
+    }
+  ]
+}

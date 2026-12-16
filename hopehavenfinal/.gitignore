@@ -1,0 +1,12 @@
+# installed or built again on every computer
+node_modules/
+dist/
+target/
+
+# local data: accounts, records and uploaded photos never belong on GitHub
+data/
+backend/uploads/
+
+# passwords and personal settings
+.env
+.env.*
