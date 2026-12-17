@@ -9,7 +9,8 @@
 Child profiles, health, school progress, family care and support, together in one friendly workspace.
 
 
-<img src="docs/screenshots/home.png" width="900" alt="Hope Haven home page with paper cut-out children playing">
+<img width="1853" height="913" alt="image" src="https://github.com/user-attachments/assets/ecb67dc2-18ec-4fed-a6cb-abf5350ed053" />
+
 
 </div>
 
@@ -47,11 +48,14 @@ Child profiles, health, school progress, family care and support, together in on
 
 | Dashboard | Children |
 |---|---|
-| <img src="docs/screenshots/dashboard.png" alt="Dashboard with children, alerts and birthdays"> | <img src="docs/screenshots/children.png" alt="Child directory with one card for each child"> |
+| <img width="1863" height="915" alt="image" src="https://github.com/user-attachments/assets/b3e65293-b864-4cc8-88c8-c82318c974ec" />
+ |
 
 | Education records | On a phone |
 |---|---|
-| <img src="docs/screenshots/education.png" alt="Education records"> | <img src="docs/screenshots/phone.png" width="260" alt="Home page on a phone"> |
+| !<img width="1849" height="915" alt="image" src="https://github.com/user-attachments/assets/8bfbd3d1-b998-414b-8628-8928bfa75afb" />
+
+ |
 
 ## Technologies
 
