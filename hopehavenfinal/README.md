@@ -8,10 +8,6 @@
 
 Child profiles, health, school progress, family care and support, together in one friendly workspace.
 
-![Java 17+](https://img.shields.io/badge/Java-17%2B-c42a63)
-![Spring Boot 3.4](https://img.shields.io/badge/Spring_Boot-3.4-17634f)
-![React 18](https://img.shields.io/badge/React-18-5b2a86)
-![MySQL 8+](https://img.shields.io/badge/MySQL-8%2B-b36b00)
 
 <img src="docs/screenshots/home.png" width="900" alt="Hope Haven home page with paper cut-out children playing">
 
