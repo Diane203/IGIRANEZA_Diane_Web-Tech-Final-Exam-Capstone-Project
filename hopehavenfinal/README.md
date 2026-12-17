@@ -48,12 +48,20 @@ Child profiles, health, school progress, family care and support, together in on
 
 | Dashboard | Children |
 |---|---|
-| <img width="1863" height="915" alt="image" src="https://github.com/user-attachments/assets/b3e65293-b864-4cc8-88c8-c82318c974ec" />
+<img width="1853" height="913" alt="image" src="https://github.com/user-attachments/assets/a5acb7d2-f930-4658-909f-375d52d7f85a" />
+<img width="1848" height="903" alt="image" src="https://github.com/user-attachments/assets/ac18a08a-8e70-4257-be29-aeef9561cbda" />
+
+|<img width="1849" height="915" alt="image" src="https://github.com/user-attachments/assets/8bfbd3d1-b998-414b-8628-8928bfa75afb" /> 
+
+
  |
 
 | Education records | On a phone |
 |---|---|
-| !<img width="1849" height="915" alt="image" src="https://github.com/user-attachments/assets/8bfbd3d1-b998-414b-8628-8928bfa75afb" />
+| <img width="1865" height="906" alt="image" src="https://github.com/user-attachments/assets/b9fcab4c-0ee8-494b-a46f-38012d2850da" />
+<img width="1860" height="907" alt="image" src="https://github.com/user-attachments/assets/345b426a-5086-40dd-b2c5-696c19fa7614" />
+
+
 
  |
 
